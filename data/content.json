@@ -1,5 +1,35 @@
 [      
       {
+        "title": "Deluluversity Renovations Part 3: Newsroom",
+        "type": "projects",
+        "category": "coding",
+        "image": null,
+        "description": "I have not updated my website at all this semester! I realized it was hard to go into Github and manually edit things, so it would be cool if I used Python requests to automatically update my site with media from my Instagram and google photos. I post much more on Instagram",
+        "links": ["https://github.com/YoungPeoplesPursuit/Deluluversity/tree/main"],
+        "linktext": ["View on Github"],  
+        "tags": ["programming","2026"]
+    },
+      {
+        "title": "When AI can solve math problems, what is worth teaching?",
+        "type": "blog",
+        "category": "essays",
+        "image": null,
+        "description": "Changes the MIT math department has made to prepare students for a future with AI. Especially relevant after the Riemann Hypothesis proof.",
+        "links": ["https://thetech.com/2026/10/22/head-of-the-charles-2026"],
+        "linktext": ["View on The Tech"],
+        "tags": ["math", "mit", "machine-learning","2026"]
+    },
+      {
+        "title": "The Head of the Charles 2026",
+        "type": "blog",
+        "category": "essays",
+        "image": null,
+        "description": "The first artcle I wrote for the MIT Tech. I had a wonderful weekend at the Head of the Charles!",
+        "links": ["https://thetech.com/2026/10/22/head-of-the-charles-2026"],
+        "linktext": ["View on The Tech"],
+        "tags": ["boston", "boat","2026"]
+    },
+      {
         "title": "Sweet Home Alabama",
         "type": "blog",
         "category": "stories",
