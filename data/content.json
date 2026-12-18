@@ -1,5 +1,15 @@
 [      
       {
+        "title": "Real Analysis",
+        "type": "study-guides",
+        "category": "MIT",
+        "image": null,
+        "description": "Real Analysis 18.100B taught by Prof. Guth in fall 2026.",
+        "links": ["https://drive.google.com/file/d/17TpXx_fAU_kKkBKyJx5GZH96Ox2cWPwU/view?usp=sharing"],
+        "linktext": ["View PDF"],  
+        "tags": ["math", "mit","2026"]
+    },
+      {
         "title": "Deluluversity Renovations Part 3: Newsroom",
         "type": "projects",
         "category": "coding",
