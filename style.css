@@ -43,6 +43,14 @@ nav a:hover {
     background-color: #053e5e;
     color: #dec5c3;
 }
+.updates-bar {
+    background-color: #053e5e;
+    padding: 8px 20px;
+    text-align: right;
+}
+.updates-bar a {
+    color: #f2f6f7;
+}
 .content {
     padding: 20px;
     max-width: 1080px;
@@ -118,5 +126,37 @@ nav a:hover {
 }
 
 .random-hidden {
+    display: none !important;
+}
+
+.newsroom-feed {
+    margin-bottom: 12px;
+}
+.newsroom-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin: 12px 0 32px;
+}
+.newsroom-controls button {
+    padding: 8px 14px;
+    cursor: pointer;
+    background-color: #053e5e;
+    color: #f2f6f7;
+    border: 0;
+}
+.newsroom-controls button:disabled {
+    cursor: default;
+    opacity: 0.55;
+}
+.newsroom-embed {
+    display: block;
+    width: min(100%, 540px);
+    height: 680px;
+    margin: 0 auto 16px;
+    border: 0;
+}
+[hidden] {
     display: none !important;
 }

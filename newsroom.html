@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="interactive clicking parts.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Newsroom</h1>
+        <h4>New reels, photos, and writing from around the web</h4>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="art.html">Art</a>
+        <a href="blog.html">Writings</a>
+        <a href="study-guides.html">Academics</a>
+        <a href="projects.html">Projects</a>
+    </nav>
+
+    <main class="content">
+        <section>
+            <h2>Instagram</h2>
+            <div id="instagram-feed" class="gallery newsroom-feed">
+                <!-- AUTO:newsroom:instagram:start -->
+
+<!-- AUTO:newsroom:instagram:end -->
+            </div>
+            <p class="newsroom-empty">No Instagram posts have been imported yet.</p>
+            <div class="newsroom-controls" data-feed-controls="instagram-feed">
+                <button type="button" data-page-action="previous" disabled>Newer</button>
+                <span data-page-status aria-live="polite">Page 1 of 1</span>
+                <button type="button" data-page-action="next" disabled>Older</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Google Photos</h2>
+            <div id="google-photos-feed" class="gallery newsroom-feed">
+                <!-- AUTO:newsroom:google-photos:start -->
+
+<!-- AUTO:newsroom:google-photos:end -->
+            </div>
+            <p class="newsroom-empty">No Google Photos selections have been added yet.</p>
+            <div class="newsroom-controls" data-feed-controls="google-photos-feed">
+                <button type="button" data-page-action="previous" disabled>Newer</button>
+                <span data-page-status aria-live="polite">Page 1 of 1</span>
+                <button type="button" data-page-action="next" disabled>Older</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Medium</h2>
+            <div id="medium-feed" class="gallery newsroom-feed">
+                <!-- AUTO:newsroom:medium:start -->
+
+<!-- AUTO:newsroom:medium:end -->
+            </div>
+            <p class="newsroom-empty">No Medium posts have been imported yet.</p>
+            <div class="newsroom-controls" data-feed-controls="medium-feed">
+                <button type="button" data-page-action="previous" disabled>Newer</button>
+                <span data-page-status aria-live="polite">Page 1 of 1</span>
+                <button type="button" data-page-action="next" disabled>Older</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
